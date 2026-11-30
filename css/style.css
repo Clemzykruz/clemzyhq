@@ -177,9 +177,8 @@ button {
   align-items: center;
 
   /* CHECK THE BG IMAGE */
-  background: #202020
-    url("https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=2200&q=85")
-    center/cover fixed no-repeat;
+  background: #202020 url("../images/hero-medium-unsplash.jpg") center/cover
+    fixed no-repeat;
   color: var(--white);
   text-align: left;
 }
@@ -784,6 +783,9 @@ button {
 @media (prefers-reduced-motion: reduce) {
   .client-track {
     animation: none;
+  }
+  .hide-on-reduced-motion {
+    display: none;
   }
   html {
     scroll-behavior: auto;

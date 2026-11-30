@@ -140,28 +140,25 @@ UI.counters.elements.forEach((counter) => counterObserver.observe(counter));
 
 const testimonials = [
   {
-    name: "Tim Cook",
-    role: "Apple",
+    name: "Monalisa Kimbell",
+    role: "phibil",
     quote:
-      "The team at Glint understood our vision from the beginning and translated it into an experience that feels unmistakably ours.",
-    image:
-      "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=120&q=80",
+      "The team at ClemzyHQ understood our vision from the beginning and translated it into an experience that feels unmistakably ours.",
+    image: "./images/avatar1.jpg",
   },
   {
     name: "Sundar Pichai",
     role: "Google",
     quote:
       "A thoughtful, talented team with a rare ability to turn ambitious ideas into clear and beautiful digital experiences.",
-    image:
-      "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80",
+    image: "./images/avatar2.jpg",
   },
   {
-    name: "Satya Nadella",
+    name: "satoshi Nada",
     role: "Microsoft",
     quote:
-      "Glint brought clarity, creativity, and care to every part of the project. The result exceeded our expectations.",
-    image:
-      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80",
+      "ClemzyHQ brought clarity, creativity, and care to every part of the project. The result exceeded our expectations.",
+    image: "./images/avatar3.jpg",
   },
 ];
 
